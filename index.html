@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration Form</title>
+        <meta charset="UFT-8">
+        <style>
+            .box{
+               
+                max-width: fit-content;
+                font-weight: bold;
+            }
+            table{
+                border-spacing: 10px;
+            }
+           
+            
+        </style>
+    </head>
+    <body style="background-color: rgb(183, 139, 224);">
+        <center>
+            <div class="box">
+                <form spellcheck="true" autocomplete="on" name="RegistrationForm" >
+                <fieldset>
+                    <legend >RegistrationForm</legend>
+                    <table>
+                        <tr>
+                       <td> <label for="name">Full Name :</label></td> 
+                       <td> <input id="name" type="text"  name="FullName" required maxlength="30"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="email">Email :</label></td>
+                        <td><input id="email" type="email" name="Email" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="password">Password :</label></td>
+                        <td><input id="password" type="password" name="Password"></td>
+                    </tr>
+                    <tr>
+                        <td> <label>Gender :</label></td>
+                        <td><input type="radio" name="Gender">
+                        <label>Male</label>
+                     <input type="radio" name="Gender">
+                    <label>Female</label></td>
+                    </tr>
+                    <tr>
+                        <td><label>Skills :</label></td>
+                        <td>    <input type="checkbox" id="C#" name="skill" value="C#">
+                    <label for="C#">C#</label><br>
+                    <input type="checkbox" id="SQLServer" name="skill" value="SQLServer">
+                    <label for="SQLServer">SQLServer</label><br>
+                    <input type="checkbox" id="HTMLandCSS" name="skill" value="HTMLandCSS">
+                    <label for="HTMLandCSS">HTMLandCSS</label><br>
+                    <input type="checkbox" id="JavaScript" name="skill" value="JavaScript">
+                    <label for="JavaScript">JavaScript</label></td>
+                    </tr>
+                    <tr>
+                        <td>  <label for="country">Country :</label></td>
+                        <td>
+                        <select Id="country" name="Country" required>
+                        <option value="India">India</option>
+                        <option value="French">French</option>
+                        <option value="Sweden">Sweden</option>
+                        <option value="England">England</option>
+                        <option value="Russia">Russia</option>
+                        <option value="America">America</option>
+                        <option value="Finland">Finland</option>
+                        <option value="Germany">Germany</option>
+                    </select></td>
+                    </tr>
+                    <tr>
+                        <td><input type="submit"></td>
+                    </tr>
+                    
+                     </table>
+                </fieldset>
+            </form>
+
+
+            </div>
+
+        </center>
+       
+           
+        
+            
+        
+    </body>
+</html>
